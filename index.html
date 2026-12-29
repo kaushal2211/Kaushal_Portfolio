@@ -5,99 +5,93 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kaushal Patel | QA Engineer Portfolio</title>
   <meta name="description" content="Kaushal Patel is a QA Engineer in Ahmedabad, working in manual and automation testing for healthcare (EHR) systems.">
-  <meta name="theme-color" content="#0d0d0d">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Kaushal Patel | QA Engineer">
   <meta property="og:description" content="Manual and automation testing for healthcare (EHR) systems.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233b82f6'/%3E%3Cpath d='M9 17l5 5 10-12' fill='none' stroke='white' stroke-width='3.5'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a56b8'/%3E%3Cpath d='M9 17l5 5 10-12' fill='none' stroke='white' stroke-width='3.5'/%3E%3C/svg%3E">
   <style>
     :root {
-      --bg: #0d0d0d;
-      --surface: #171717;
-      --line: #2e2e2e;
-      --text: #f2f2f2;
-      --muted: #b3b3b3;
-      --accent: #6ea8ff;
-      --button: #2563eb;
+      --bg: #ffffff;
+      --band: #f3f6fa;
+      --line: #d9e0e8;
+      --text: #14202e;
+      --muted: #4d5b6b;
+      --accent: #1a56b8;
+      --accent-dark: #123f8a;
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-
-    a { color: inherit; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     ul { list-style: none; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: var(--accent-dark); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
 
-    .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
-
-    .skip-link { position: absolute; left: 16px; top: -60px; padding: 8px 16px; background: var(--button); z-index: 20; }
-    .skip-link:focus { top: 12px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .skip-link { position: absolute; left: 16px; top: -60px; padding: 8px 16px; background: var(--accent); color: #fff; z-index: 20; }
+    .skip-link:focus { top: 12px; color: #fff; }
 
     /* Navigation */
     .site-nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
-    .site-nav .container { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; min-height: 60px; }
-    .brand { font-weight: 700; text-decoration: none; white-space: nowrap; }
-    .nav-links { display: flex; gap: 24px; }
-    .nav-links a { display: block; padding: 8px 0; color: var(--muted); text-decoration: none; }
-    .nav-links a:hover { color: var(--text); }
+    .site-nav .container { display: flex; align-items: center; justify-content: space-between; gap: 0 24px; min-height: 60px; }
+    .site-nav a { color: var(--text); text-decoration: none; }
+    .brand { font-weight: 700; white-space: nowrap; }
+    .nav-links { display: flex; gap: 28px; }
+    .nav-links a { display: block; padding: 8px 0; color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); }
 
     /* Intro */
-    .hero { padding: 104px 0 88px; }
-    h1 { font-size: clamp(2.75rem, 8vw, 4.75rem); line-height: 1.05; letter-spacing: -0.03em; }
-    .role { margin-top: 16px; font-size: clamp(1.15rem, 3vw, 1.5rem); color: var(--accent); }
-    .summary { margin-top: 24px; max-width: 62ch; font-size: 1.1rem; color: var(--muted); }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-    .button { padding: 11px 22px; border: 1px solid #555; border-radius: 8px; font-weight: 600; text-decoration: none; transition: background-color .15s, border-color .15s; }
-    .button:hover { border-color: var(--text); }
-    .button.primary { background: var(--button); border-color: var(--button); color: #fff; }
-    .button.primary:hover { background: #1d4ed8; }
+    .hero { background: var(--band); border-bottom: 1px solid var(--line); }
+    .hero .container { display: grid; grid-template-columns: 1fr 260px; gap: 40px 72px; align-items: end; padding-top: 80px; padding-bottom: 72px; }
+    h1 { font-size: clamp(2.5rem, 6vw, 3.75rem); line-height: 1.08; letter-spacing: -0.025em; }
+    .role { margin-top: 10px; font-size: 1.35rem; font-weight: 600; color: var(--accent); }
+    .summary { margin-top: 20px; max-width: 60ch; font-size: 1.1rem; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { padding: 10px 22px; border: 1px solid var(--accent); border-radius: 6px; font-weight: 600; text-decoration: none; transition: background-color .15s; }
+    .button:hover { background: #e4ecf8; }
+    .button.primary { background: var(--accent); color: #fff; }
+    .button.primary:hover { background: var(--accent-dark); }
+    .totals { display: grid; gap: 20px; }
+    .totals li { padding-top: 14px; border-top: 1px solid #b9c5d3; color: var(--muted); }
+    .totals strong { display: block; font-size: 2.25rem; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
 
-    .totals { display: flex; flex-wrap: wrap; gap: 20px 56px; margin-top: 48px; }
-    .totals strong { display: block; font-size: 2.1rem; line-height: 1.2; letter-spacing: -0.02em; }
-    .totals li { color: var(--muted); }
-    .totals strong { color: var(--text); }
+    /* Sections: heading on the left, content on the right */
+    section { display: grid; grid-template-columns: 200px 1fr; gap: 20px 48px; padding: 60px 0; }
+    section + section { border-top: 1px solid var(--line); }
+    h2 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.01em; }
+    h3 { font-size: 1.15rem; line-height: 1.4; }
+    .meta { color: var(--muted); }
+    .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 24px; }
 
-    /* Sections */
-    section { padding: 64px 0; border-top: 1px solid var(--line); }
-    h2 { margin-bottom: 32px; font-size: 1.9rem; line-height: 1.2; letter-spacing: -0.02em; }
-    h3 { font-size: 1.2rem; line-height: 1.35; }
-    .meta { margin-top: 4px; color: var(--muted); }
+    .points { margin-top: 10px; max-width: 72ch; }
+    .points li { position: relative; padding: 3px 0 3px 18px; }
+    .points li::before { content: ''; position: absolute; left: 0; top: 13px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 
-    .points { margin-top: 16px; max-width: 72ch; }
-    .points li { position: relative; padding: 5px 0 5px 28px; }
-    .points li::before { content: ''; position: absolute; left: 4px; top: 12px; width: 6px; height: 11px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .section-intro { margin-bottom: 28px; max-width: 72ch; color: var(--muted); }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 36px 48px; }
 
-    .section-intro { margin: -16px 0 28px; max-width: 72ch; color: var(--muted); }
-    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; }
-    .project { padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
-
-    .skills > div { display: grid; grid-template-columns: 200px 1fr; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-    .skills > div:first-child { padding-top: 0; }
-    .skills > div:last-child { border-bottom: 0; }
+    .skills { display: grid; gap: 14px; }
+    .skills > div { display: grid; grid-template-columns: 170px 1fr; gap: 0 24px; }
     dt { font-weight: 600; }
     dd { color: var(--muted); }
 
-    .contact-list { display: grid; gap: 12px; font-size: 1.1rem; }
-    .contact-list a { text-decoration-color: var(--accent); text-underline-offset: 4px; overflow-wrap: anywhere; }
-    .contact-list a:hover { color: var(--accent); }
+    .contact-list { display: grid; gap: 8px; }
+    .contact-list a { overflow-wrap: anywhere; }
 
-    footer { padding: 32px 0; border-top: 1px solid var(--line); color: var(--muted); }
+    footer { padding: 28px 0; background: var(--band); border-top: 1px solid var(--line); color: var(--muted); }
+
+    @media (max-width: 800px) {
+      .hero .container { grid-template-columns: 1fr; padding-top: 52px; padding-bottom: 48px; }
+      .totals { grid-template-columns: 1fr 1fr; }
+      section { grid-template-columns: 1fr; padding: 44px 0; }
+    }
 
     @media (max-width: 640px) {
-      html { scroll-padding-top: 108px; }
-      .site-nav .container { flex-direction: column; align-items: flex-start; gap: 0; padding-top: 10px; padding-bottom: 6px; }
+      html { scroll-padding-top: 88px; }
+      .site-nav .container { flex-direction: column; align-items: flex-start; padding-top: 10px; padding-bottom: 6px; }
       .nav-links { width: 100%; justify-content: space-between; gap: 10px; font-size: .92rem; }
-      .hero { padding: 64px 0; }
-      section { padding: 48px 0; }
-      .project { padding: 22px; }
       .skills > div { grid-template-columns: 1fr; }
     }
 
@@ -107,9 +101,11 @@
     }
 
     @media print {
-      :root { --bg: #fff; --surface: #fff; --line: #ccc; --text: #000; --muted: #333; --accent: #1d4ed8; }
-      .site-nav, .actions, .skip-link { display: none; }
-      .hero, section { padding: 20px 0; }
+      body { font-size: 10.5pt; }
+      .site-nav, .actions, .skip-link, footer { display: none; }
+      .hero .container { padding-top: 0; padding-bottom: 16px; }
+      section { padding: 16px 0; gap: 8px 24px; grid-template-columns: 110px 1fr; }
+      .projects { gap: 14px 24px; }
       .project { break-inside: avoid; }
     }
   </style>
@@ -130,115 +126,130 @@
     </div>
   </nav>
 
-  <main id="main" class="container">
+  <main id="main">
     <header class="hero" id="top">
-      <h1>Kaushal Patel</h1>
-      <p class="role">QA Engineer for healthcare software</p>
-      <p class="summary">
-        I do manual and automation testing at Aditadv. Tech Pvt. Ltd. in Ahmedabad, using Selenium,
-        Cypress, Postman and Claude. I've tested electronic health record (EHR) systems, AI products,
-        a CRM and online scheduling.
-      </p>
-      <div class="actions">
-        <a class="button primary" href="mailto:kaushalp2211@gmail.com">Email me</a>
-        <a class="button" href="https://github.com/kaushal2211">GitHub</a>
+      <div class="container">
+        <div>
+          <h1>Kaushal Patel</h1>
+          <p class="role">QA Engineer, Healthcare Software</p>
+          <p class="summary">
+            I test healthcare products at Aditadv. Tech Pvt. Ltd., from electronic health records (EHR)
+            and patient scheduling to AI assistants, combining manual testing with automation.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="mailto:kaushalp2211@gmail.com">Email me</a>
+            <a class="button" href="https://github.com/kaushal2211">GitHub</a>
+          </div>
+        </div>
+        <ul class="totals" aria-label="Career totals">
+          <li><strong>1,500+</strong> bugs reported</li>
+          <li><strong>1,000+</strong> test cases written</li>
+        </ul>
       </div>
-      <ul class="totals" aria-label="Career totals">
-        <li><strong>1,500+</strong> bugs reported</li>
-        <li><strong>1,000+</strong> test cases written</li>
-      </ul>
     </header>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <h3>QA Engineer</h3>
-      <p class="meta">Aditadv. Tech Pvt. Ltd. | Jan 2024 – Present</p>
-      <ul class="points">
-        <li>Developed detailed defect reports and collaborated with dev teams to resolve issues.</li>
-        <li>Led manual and automated end-to-end testing across staging and production environments.</li>
-        <li>Improved cron job reliability by scripting and analyzing test cases and logs.</li>
-        <li>Use Claude to help write test cases, automation scripts and bug reports.</li>
-        <li>Played a key role in EHR system integration, ensuring compliance with healthcare standards.</li>
-      </ul>
-    </section>
+    <div class="container">
+      <section id="experience">
+        <h2>Experience</h2>
+        <div>
+          <div class="job-head">
+            <h3>QA Engineer, Aditadv. Tech Pvt. Ltd.</h3>
+            <p class="meta">Jan 2024 – Present</p>
+          </div>
+          <ul class="points">
+            <li>Lead manual and automated end-to-end testing across staging and production environments.</li>
+            <li>Play a key role in EHR system integration, ensuring compliance with healthcare standards.</li>
+            <li>Write detailed defect reports and work with developers to resolve issues.</li>
+            <li>Improved cron job reliability by scripting test cases and analyzing logs.</li>
+            <li>Use Claude to help write test cases, automation scripts and bug reports.</li>
+          </ul>
+        </div>
+      </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <p class="section-intro">I tested AI Recare, AI Front Desk, Online Scheduling and the CRM both manually and with automation.</p>
-      <div class="projects">
-        <article class="project">
-          <h3>AI Recare</h3>
-          <ul class="points">
-            <li>Tested how the product finds patients who are due for a follow-up visit.</li>
-            <li>Tested automated patient outreach and checked the accuracy of the AI’s replies.</li>
-            <li>Verified that patient data syncs correctly with the EHR.</li>
-          </ul>
-        </article>
-        <article class="project">
-          <h3>AI Front Desk</h3>
-          <ul class="points">
-            <li>Tested AI handling of phone calls, chats and texts, including booking and changing appointments.</li>
-            <li>Checked for wrong or unexpected AI answers.</li>
-            <li>Tested the handover from the AI to a human.</li>
-          </ul>
-        </article>
-        <article class="project">
-          <h3>Online Scheduling</h3>
-          <ul class="points">
-            <li>Tested appointment booking against provider availability, including double bookings.</li>
-            <li>Verified that bookings sync correctly with connected systems.</li>
-          </ul>
-        </article>
-        <article class="project">
-          <h3>CRM</h3>
-          <ul class="points">
-            <li>Tested record management.</li>
-            <li>Tested leads and the sales pipeline.</li>
-          </ul>
-        </article>
-        <article class="project">
-          <h3>Electronic Health Record (EHR) Testing</h3>
-          <ul class="points">
-            <li>Tested EHR modules like Reminders, Recall Reports, and Family Reminders.</li>
-            <li>Verified synchronization between Last Contacted Date and patient records.</li>
-          </ul>
-        </article>
-        <article class="project">
-          <h3>Cron Job Validation</h3>
-          <ul class="points">
-            <li>Automated testing for cron jobs and ensured accurate schedule execution.</li>
-            <li>Used logs to identify and resolve job failures proactively.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div>
+          <p class="section-intro">AI Recare, AI Front Desk, Online Scheduling and the CRM were tested both manually and with automation.</p>
+          <div class="projects">
+            <article class="project">
+              <h3>AI Recare</h3>
+              <ul class="points">
+                <li>Validated how patients due for a follow-up visit are identified.</li>
+                <li>Tested automated patient outreach and the accuracy of AI replies.</li>
+                <li>Verified patient data sync with the EHR.</li>
+              </ul>
+            </article>
+            <article class="project">
+              <h3>AI Front Desk</h3>
+              <ul class="points">
+                <li>Tested AI handling of calls, chats and texts, including booking and changing appointments.</li>
+                <li>Checked for incorrect and unexpected AI answers.</li>
+                <li>Verified handover from the AI to a human.</li>
+              </ul>
+            </article>
+            <article class="project">
+              <h3>Online Scheduling</h3>
+              <ul class="points">
+                <li>Tested appointment booking against provider availability, including double bookings.</li>
+                <li>Verified booking sync with connected systems.</li>
+              </ul>
+            </article>
+            <article class="project">
+              <h3>CRM</h3>
+              <ul class="points">
+                <li>Tested record management, leads and the sales pipeline.</li>
+              </ul>
+            </article>
+            <article class="project">
+              <h3>Electronic Health Records (EHR)</h3>
+              <ul class="points">
+                <li>Tested the Reminders, Recall Reports and Family Reminders modules.</li>
+                <li>Verified sync between Last Contacted Date and patient records.</li>
+              </ul>
+            </article>
+            <article class="project">
+              <h3>Cron Job Validation</h3>
+              <ul class="points">
+                <li>Automated tests to confirm that scheduled jobs run on time.</li>
+                <li>Used logs to identify and help resolve job failures.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <dl class="skills">
-        <div><dt>Testing types</dt><dd>Manual, Automation, Functional, Regression, Non-functional, Mobile, API</dd></div>
-        <div><dt>Test management</dt><dd>Test Planning, Test Case Design, Defect Reporting</dd></div>
-        <div><dt>Tools</dt><dd>Selenium, Cypress, Postman, Katalon Studio, Git, Claude</dd></div>
-        <div><dt>Healthcare</dt><dd>EHR Integration, Cloud EHR, Cron Job Testing, Family Reminder Systems</dd></div>
-        <div><dt>Languages</dt><dd>Gujarati, Hindi, English</dd></div>
-      </dl>
-    </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Testing</dt><dd>Manual, automation, functional, regression, non-functional, mobile, API</dd></div>
+          <div><dt>Test management</dt><dd>Test planning, test case design, defect reporting</dd></div>
+          <div><dt>Tools</dt><dd>Selenium, Cypress, Postman, Katalon Studio, Git, Claude</dd></div>
+          <div><dt>Healthcare</dt><dd>EHR integration, cloud EHR, cron job testing, family reminder systems</dd></div>
+          <div><dt>Languages</dt><dd>English, Hindi, Gujarati</dd></div>
+        </dl>
+      </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <h3>Bachelor of Engineering (Computer Science &amp; Engineering)</h3>
-      <p class="meta">Sal Engineering &amp; Technical Institute | 2020–2024 | CGPA 7.16</p>
-      <p class="meta">H.S.C. 2020 | S.S.C. 2018</p>
-    </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div>
+          <div class="job-head">
+            <h3>Bachelor of Engineering, Computer Science &amp; Engineering</h3>
+            <p class="meta">2020–2024</p>
+          </div>
+          <p class="meta">Sal Engineering &amp; Technical Institute, CGPA 7.16</p>
+          <p class="meta">H.S.C. 2020, S.S.C. 2018</p>
+        </div>
+      </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <ul class="contact-list">
-        <li><a href="mailto:kaushalp2211@gmail.com">kaushalp2211@gmail.com</a></li>
-        <li><a href="tel:+918320363751">+91 8320363751</a></li>
-        <li>Ahmedabad, Gujarat</li>
-      </ul>
-    </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li><a href="mailto:kaushalp2211@gmail.com">kaushalp2211@gmail.com</a></li>
+          <li><a href="tel:+918320363751">+91 83203 63751</a></li>
+          <li>Ahmedabad, Gujarat, India</li>
+        </ul>
+      </section>
+    </div>
   </main>
 
   <footer>
