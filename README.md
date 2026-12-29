@@ -10,10 +10,22 @@ Hi! I'm **Kaushal Patel**, a passionate QA Engineer from Ahmedabad, Gujarat. Wit
 
 ---
 
+## 📂 Products Tested
+
+- AI Recare
+- AI Front Desk
+- CRM
+- Online Scheduling
+- Electronic Health Records (EHR)
+
+**Career totals:** 1,500+ bugs reported, 1,000+ test cases written
+
+---
+
 ## 🧪 Key Skills
 
 - **Testing**: Manual, Automation, Functional, Regression, API, Mobile, Non-functional
-- **Tools**: Selenium, Cypress, Postman, Katalon Studio, Git,
+- **Tools**: Selenium, Cypress, Postman, Katalon Studio, Git, Claude
 - **Techniques**: Test Planning, Test Case Design, Defect Reporting
 - **Domain**: Electronic Health Records (EHR), Cron Job Testing, Cloud Healthcare Systems
 
